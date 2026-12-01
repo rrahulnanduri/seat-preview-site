@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seat Preview privacy policy</title>
+    <!-- Same text as PRIVACY.md. Keep the two copies the same. -->
+    <style>
+      :root {
+        color-scheme: dark;
+        --fg: #f4ece1;
+        --muted: #a3978d;
+        --line: rgba(255, 236, 210, 0.12);
+        --gold: #ffcb6b;
+      }
+      body {
+        margin: 0;
+        background: #0e0b0f;
+        color: var(--fg);
+        font: 15px/1.6 "Segoe UI", system-ui, sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 40px 20px 60px;
+      }
+      h1 {
+        font-size: 28px;
+        letter-spacing: 0.02em;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 18px;
+        color: var(--gold);
+        margin: 32px 0 8px;
+      }
+      p.date,
+      td:last-child {
+        color: var(--muted);
+      }
+      a {
+        color: var(--gold);
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 8px 10px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      code {
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Seat Preview privacy policy</h1>
+      <p class="date">Last updated: 1 December 2026</p>
+      <p>
+        Seat Preview is a browser extension. It shows a 3D view from a seat in a cinema, so that you can see the screen
+        before you book. This policy tells you what data the extension uses and what it does with that data.
+      </p>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>Seat Preview reads the seat map of a cinema booking page.</li>
+        <li>It does all work on your device. It sends no data to us or to any other party.</li>
+        <li>It keeps no booking data. It stores only one setting: that you agreed to the notice.</li>
+        <li>It never selects seats, books, or pays for you.</li>
+      </ul>
+
+      <h2>What data the extension reads</h2>
+      <p>Seat Preview reads <strong>website content</strong> on the booking page, only to find the seat map:</p>
+      <ul>
+        <li>
+          seat rows and seat numbers, the position of each seat, and which seats are free, taken, or selected;
+        </li>
+        <li>the seat data that the booking site loads into the page (the site's own responses to its own requests);</li>
+        <li>where your pointer is on the seat map, and which seat you click, so that the view follows your seat.</li>
+      </ul>
+      <p>
+        The extension looks only at data that looks like a seat map. It does not read form fields or passwords. It does
+        not use payment data or your name, email, or address, also when a site puts them in the same response as the
+        seats. It does not record your browsing history.
+      </p>
+
+      <h2>When the extension reads a page</h2>
+      <ul>
+        <li>Never before you agree to the notice in the side panel.</li>
+        <li>
+          On a tab where you click the Seat Preview icon in the toolbar. The browser gives the extension access to that
+          tab only, until the tab goes to another page.
+        </li>
+        <li>
+          On a site where you click <strong>Read &lt;site&gt; automatically</strong> and then allow access in the
+          browser's prompt. You can remove this access at any time in the browser's extension settings, or with
+          <strong>Stop reading pages</strong> in the side panel.
+        </li>
+      </ul>
+
+      <h2>What the extension does with the data</h2>
+      <p>
+        It turns the seat map into a 3D model of the hall and calculates viewing angles. This happens in your browser.
+        The data stays in memory while the page is open and is gone when you close the tab or the panel.
+      </p>
+      <ul>
+        <li>
+          <strong>No transfer.</strong> The extension sends no data to any server. It has no analytics, no tracking,
+          and no ads.
+        </li>
+        <li>
+          <strong>No storage.</strong> It saves no seat maps, no booking data, and no browsing data. It saves one value
+          in the browser's extension storage: the version of the notice that you agreed to.
+        </li>
+        <li>
+          <strong>No sale and no sharing.</strong> We do not sell, rent, or give data to any party. We do not use data
+          for advertising, credit checks, or any purpose other than the seat view.
+        </li>
+        <li>
+          <strong>Problem reports stay with you.</strong> "Something looks wrong?" in the panel makes a short text with
+          the site name and counts (seats, rows, how the map was read). It has no seat choices, no page text, and no
+          personal data. The extension does not send it: you copy it and decide where to share it.
+        </li>
+        <li>
+          <strong>Seat outline.</strong> "Outline found seats on the page" draws boxes over the page, only while it is
+          on. It does not change the page's content and does not click anything.
+        </li>
+        <li><strong>No remote code.</strong> All code is in the extension package.</li>
+      </ul>
+
+      <h2>Third-party services</h2>
+      <p>
+        Seat Preview uses no third-party services: no analytics, no error reporting, no advertising, and no servers of
+        its own.
+      </p>
+
+      <h2>Data retention and deletion</h2>
+      <p>
+        Seat map data exists only in memory while the booking page and the panel are open. It is gone when you close
+        the tab, go to another page, or close the panel. The one stored value (the notice version you agreed to) stays
+        until you click <strong>Stop reading pages</strong> in the panel or remove the extension. Both also remove all
+        site access.
+      </p>
+
+      <h2>Limited Use</h2>
+      <p>
+        The use of information that Seat Preview receives complies with the
+        <a href="https://developer.chrome.com/docs/webstore/program-policies/policies" target="_blank" rel="noreferrer"
+          >Chrome Web Store User Data Policy</a
+        >, including the Limited Use requirements.
+      </p>
+
+      <h2>Permissions</h2>
+      <table>
+        <tr>
+          <th>Permission</th>
+          <th>Why</th>
+        </tr>
+        <tr>
+          <td><code>activeTab</code></td>
+          <td>Read the seat map on the tab where you click the icon.</td>
+        </tr>
+        <tr>
+          <td><code>scripting</code></td>
+          <td>Add the seat map reader to that tab, or to a site that you allowed.</td>
+        </tr>
+        <tr>
+          <td><code>sidePanel</code></td>
+          <td>Show the 3D view next to the booking page.</td>
+        </tr>
+        <tr>
+          <td><code>storage</code></td>
+          <td>Remember that you agreed to the notice. Nothing else.</td>
+        </tr>
+        <tr>
+          <td>Optional site access</td>
+          <td>Only for a site where you click <strong>Read &lt;site&gt; automatically</strong> and allow it.</td>
+        </tr>
+      </table>
+
+      <h2>Changes</h2>
+      <p>
+        If the extension starts to use data in a new way, we will update this policy and ask for your consent in the
+        extension before the change has effect.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy: open an issue at
+        <a href="https://github.com/rrahulnanduri/seat-preview-site/issues" target="_blank" rel="noreferrer"
+          >github.com/rrahulnanduri/seat-preview-site/issues</a
+        >.
+      </p>
+      <h2>Credits</h2>
+      <p>
+        Icon: "Projection Room" from Streamline Guidance Free by
+        <a href="https://streamlinehq.com" target="_blank" rel="noreferrer">Streamline</a>, licensed under
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>.
+        Font: Instrument Sans, SIL Open Font License 1.1.
+      </p>
+    </main>
+  </body>
+</html>

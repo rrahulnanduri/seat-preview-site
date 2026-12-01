@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seat Preview</title>
+    <meta name="description" content="See the cinema screen from your seat before you book: a 3D view, viewing angles, and a seat map." />
+    <link rel="icon" href="icon-48.png" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --fg: #fafafa;
+        --muted: #8f8f8f;
+        --line: #222;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #0b0b0b;
+        color: var(--fg);
+        font: 15px/1.6 "Segoe UI", system-ui, sans-serif;
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 56px 20px 40px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .lead {
+        margin: 16px 0 28px;
+        max-width: 620px;
+        color: var(--muted);
+        font-size: 17px;
+      }
+      img.shot {
+        display: block;
+        width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+      }
+      ul {
+        margin: 32px 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+      li {
+        margin: 4px 0;
+      }
+      li strong {
+        color: var(--fg);
+        font-weight: 500;
+      }
+      footer {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 24px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        color: var(--muted);
+      }
+      a {
+        color: var(--fg);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M0 20.5h5.5M5 15v-5l-0.557 0a3 3 0 0 0 -2.938 2.392L0.5 17.25v0.25h5m1.5 3h5.5M12 15v-5l-0.557 0a3 3 0 0 0 -2.938 2.392L7.5 17.25v0.25H14v0.5c0 1.5 0 2.5 0.75 4 0 0 0.75 1.5 1.75 1.5m-2 -9h9v-0.25S23 12 23 7.5s0.5 -6.75 0.5 -6.75V0.5h-19V3m0.382 5.249S3.623 7.436 3.623 6.42C3.623 5.636 4.239 5 5 5c0.76 0 1.374 0.636 1.374 1.421 0 1.015 -1.256 1.828 -1.256 1.828h-0.236Zm7 0s-1.26 -0.813 -1.26 -1.828C10.623 5.636 11.24 5 12 5c0.76 0 1.373 0.636 1.373 1.421 0 1.015 -1.255 1.828 -1.255 1.828h-0.236Z" stroke="#fafafa" stroke-width="1" />
+        </svg>
+        <h1>Seat Preview</h1>
+      </div>
+      <p class="lead">
+        A browser extension that shows the view from a cinema seat before you book it. Open the seat selection on a
+        booking site, click the Seat Preview icon, and move your pointer over the seats.
+      </p>
+      <img class="shot" src="screenshot.png" width="1280" height="800" alt="A booking page with the Seat Preview side panel: the 3D view from row E, seat 8, and three viewing angles." />
+      <ul>
+        <li><strong>3D view</strong> from the seat under your pointer, or the seat you selected.</li>
+        <li><strong>Viewing angles:</strong> how wide the screen looks, how far to the side you sit, and how far you look up.</li>
+        <li><strong>Private:</strong> it reads only the seat map, only after you agree, and all work happens on your device. Nothing is sent anywhere.</li>
+        <li><strong>Read only:</strong> it never selects seats, books, or pays for you.</li>
+      </ul>
+      <footer>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="https://github.com/rrahulnanduri/seat-preview-site/issues">Support and problem reports</a>
+        <span>Icon: "Projection Room" by <a href="https://streamlinehq.com">Streamline</a>, CC BY 4.0</span>
+        <span>Not connected to any cinema or ticket seller.</span>
+      </footer>
+    </main>
+  </body>
+</html>
