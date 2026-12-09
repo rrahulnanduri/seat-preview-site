@@ -61,7 +61,7 @@
   <body>
     <main>
       <h1>Seat Preview privacy policy</h1>
-      <p class="date">Last updated: 1 December 2026</p>
+      <p class="date">Last updated: 9 December 2026</p>
       <p>
         Seat Preview is a browser extension. It shows a 3D view from a seat in a cinema, so that you can see the screen
         before you book. This policy tells you what data the extension uses and what it does with that data.
@@ -71,7 +71,11 @@
       <ul>
         <li>Seat Preview reads the seat map of a cinema booking page.</li>
         <li>It does all work on your device. It sends no data to us or to any other party.</li>
-        <li>It keeps no booking data. It stores only one setting: that you agreed to the notice.</li>
+        <li>
+          Optional: <strong>Play trailers</strong>. Off until you turn it on. Then the trailer loads from YouTube or
+          from the cinema's video server, as when you watch it on their site.
+        </li>
+        <li>It keeps no booking data. It stores two settings: that you agreed to the notice, and whether trailers are on.</li>
         <li>It never selects seats, books, or pays for you.</li>
       </ul>
 
@@ -89,6 +93,27 @@
         not use payment data or your name, email, or address, also when a site puts them in the same response as the
         seats. It does not record your browsing history.
       </p>
+
+      <h2>Play trailers (optional)</h2>
+      <p>"Play trailers" is off until you turn it on in the side panel. The panel explains it first. When it is on:</p>
+      <ul>
+        <li>Seat Preview reads the <strong>film title</strong> and the <strong>trailer link</strong> on the booking page.</li>
+        <li>
+          If the booking page has no trailer link, it opens the film's own page <strong>on the same cinema site</strong>
+          (for example <code>/film/&lt;title&gt;</code>) to find one. It opens at most 6 pages, sends no cookies with
+          them, and reads only the title and the trailer link.
+        </li>
+        <li>
+          The trailer then plays on the screen in the 3D view. It loads from <strong>YouTube</strong>
+          (<code>youtube-nocookie.com</code>, the privacy-enhanced player) or from <strong>the cinema's own video
+          server</strong>. As when you watch a trailer on any website, that service gets your IP address and which
+          trailer plays. To make the YouTube player work in the extension, Seat Preview tells YouTube that the player is
+          on the Seat Preview homepage. For a cinema video, it tells the video server that the request comes from the
+          cinema's site.
+        </li>
+        <li>Seat Preview sends no seat data, no booking data, and nothing about you with these requests.</li>
+      </ul>
+      <p>You can turn trailers off at any time with <strong>Off</strong> on the 3D view. That also removes the YouTube access.</p>
 
       <h2>When the extension reads a page</h2>
       <ul>
@@ -112,11 +137,12 @@
       <ul>
         <li>
           <strong>No transfer.</strong> The extension sends no data to any server. It has no analytics, no tracking,
-          and no ads.
+          and no ads. The only exception is the optional trailer (see "Play trailers"), and then only the requests
+          needed to show it.
         </li>
         <li>
-          <strong>No storage.</strong> It saves no seat maps, no booking data, and no browsing data. It saves one value
-          in the browser's extension storage: the version of the notice that you agreed to.
+          <strong>No storage.</strong> It saves no seat maps, no booking data, and no browsing data. It saves two values
+          in the browser's extension storage: the version of the notice that you agreed to, and whether trailers are on.
         </li>
         <li>
           <strong>No sale and no sharing.</strong> We do not sell, rent, or give data to any party. We do not use data
@@ -136,16 +162,21 @@
 
       <h2>Third-party services</h2>
       <p>
-        Seat Preview uses no third-party services: no analytics, no error reporting, no advertising, and no servers of
-        its own.
+        Seat Preview uses no analytics, no error reporting, no advertising, and no servers of its own.
+      </p>
+      <p>
+        Only when you turn on "Play trailers", the trailer comes from YouTube (Google) or from the cinema's video server.
+        YouTube's privacy policy applies to the YouTube player:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">policies.google.com/privacy</a>.
       </p>
 
       <h2>Data retention and deletion</h2>
       <p>
         Seat map data exists only in memory while the booking page and the panel are open. It is gone when you close
-        the tab, go to another page, or close the panel. The one stored value (the notice version you agreed to) stays
-        until you click <strong>Stop reading pages</strong> in the panel or remove the extension. Both also remove all
-        site access.
+        the tab, go to another page, or close the panel. The film title and trailer link are kept the same way. The two
+        stored values (the notice version you agreed to, and whether trailers are on) stay until you click
+        <strong>Stop reading pages</strong> in the panel or remove the extension. Both also turn trailers off and remove
+        all site access.
       </p>
 
       <h2>Limited Use</h2>
@@ -176,11 +207,22 @@
         </tr>
         <tr>
           <td><code>storage</code></td>
-          <td>Remember that you agreed to the notice. Nothing else.</td>
+          <td>Remember that you agreed to the notice, and whether trailers are on. Nothing else.</td>
+        </tr>
+        <tr>
+          <td><code>declarativeNetRequestWithHostAccess</code></td>
+          <td>
+            Only for trailers: tell YouTube or the cinema's video server where the player is, so the trailer plays. It
+            works only on hosts that you allowed.
+          </td>
         </tr>
         <tr>
           <td>Optional site access</td>
-          <td>Only for a site where you click <strong>Read &lt;site&gt; automatically</strong> and allow it.</td>
+          <td>
+            Only for a site where you click <strong>Read &lt;site&gt; automatically</strong> and allow it. For trailers:
+            <code>youtube-nocookie.com</code> when you turn trailers on, and the cinema's video server if its trailer
+            needs it.
+          </td>
         </tr>
       </table>
 
