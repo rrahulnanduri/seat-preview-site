@@ -61,7 +61,7 @@
   <body>
     <main>
       <h1>Seat Preview privacy policy</h1>
-      <p class="date">Last updated: 9 December 2026</p>
+      <p class="date">Last updated: 11 December 2026</p>
       <p>
         Seat Preview is a browser extension. It shows a 3D view from a seat in a cinema, so that you can see the screen
         before you book. This policy tells you what data the extension uses and what it does with that data.
@@ -84,6 +84,10 @@
       <ul>
         <li>
           seat rows and seat numbers, the position of each seat, and which seats are free, taken, or selected;
+        </li>
+        <li>
+          the price area of each seat (for example "Lux" and its price), when the site gives it, to estimate which
+          seats are popular;
         </li>
         <li>the seat data that the booking site loads into the page (the site's own responses to its own requests);</li>
         <li>where your pointer is on the seat map, and which seat you click, so that the view follows your seat.</li>
@@ -127,6 +131,14 @@
           browser's prompt. You can remove this access at any time in the browser's extension settings, or with
           <strong>Stop reading pages</strong> in the side panel.
         </li>
+        <li>
+          The keyboard shortcut (Alt+Shift+O, unless you change it) and the right-click item
+          <strong>Open Seat Preview</strong> work the same as a click on the icon.
+        </li>
+        <li>
+          The toolbar icon turns orange on a page that looks like a seat map. The browser checks this itself. Seat
+          Preview does not read the page for it, and it does not learn the page or its address.
+        </li>
       </ul>
 
       <h2>What the extension does with the data</h2>
@@ -141,9 +153,9 @@
           needed to show it.
         </li>
         <li>
-          <strong>No storage.</strong> It saves no seat maps, no booking data, and no browsing data. It saves three values
-          in the browser's extension storage: the version of the notice that you agreed to, whether trailers are on, and
-          the last version of Seat Preview whose "What's new" notes you saw.
+          <strong>No storage.</strong> It saves no seat maps, no booking data, and no browsing data. It saves four values
+          in the browser's extension storage: the version of the notice that you agreed to, whether trailers are on, the
+          last version of Seat Preview whose "What's new" notes you saw, and whether you closed the "pin the icon" tip.
         </li>
         <li>
           <strong>No sale and no sharing.</strong> We do not sell, rent, or give data to any party. We do not use data
@@ -177,7 +189,8 @@
         the tab, go to another page, or close the panel. The film title and trailer link are kept the same way. The two
         stored values (the notice version you agreed to, and whether trailers are on) stay until you click
         <strong>Stop reading pages</strong> in the panel or remove the extension. Both also turn trailers off and remove
-        all site access. The "What's new" version (a version number only) stays until you remove the extension.
+        all site access. The "What's new" version (a version number only) and the closed "pin the icon" tip (yes or
+        no) stay until you remove the extension.
       </p>
 
       <h2>Limited Use</h2>
@@ -208,7 +221,21 @@
         </tr>
         <tr>
           <td><code>storage</code></td>
-          <td>Remember that you agreed to the notice, whether trailers are on, and which "What's new" notes you saw. Nothing else.</td>
+          <td>
+            Remember that you agreed to the notice, whether trailers are on, which "What's new" notes you saw, and whether
+            you closed the "pin the icon" tip. Nothing else.
+          </td>
+        </tr>
+        <tr>
+          <td><code>contextMenus</code></td>
+          <td>Add <strong>Open Seat Preview</strong> to the right-click menu. It works like a click on the icon.</td>
+        </tr>
+        <tr>
+          <td><code>declarativeContent</code></td>
+          <td>
+            Turn the icon orange on a page that looks like a seat map. The browser checks the page; Seat Preview gets no
+            data from it. Not in Firefox.
+          </td>
         </tr>
         <tr>
           <td><code>declarativeNetRequestWithHostAccess</code></td>
